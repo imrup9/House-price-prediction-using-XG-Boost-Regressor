@@ -21,5 +21,4 @@
 - R²: 0.8758
 
 ## Artifacts
-- `House_Price_Prediction.ipynb` (executed with outputs)
-- `xgb_house_price_model.joblib`
+- `House_Price_Prediction.ipynb` (single notebook with all steps and outputs)
